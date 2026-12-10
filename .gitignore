@@ -1,0 +1,5 @@
+# Hide Demo notebooks from version control
+Demo/Demo_1_Generative&Discriminative.ipynb
+Demo/Demo_2_Feature_Selection.ipynb
+Demo/Demo_3_Feature_Engineerin.ipynb
+Demo/Demo_4_Unsupervised_Learning.ipynb
